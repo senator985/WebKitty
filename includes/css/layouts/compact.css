@@ -1319,3 +1319,81 @@ html[dir="rtl"] #autoJbTimer {
 #exploitActions > button + button {
     margin-top: 8px;
 }
+
+/* GameMario visual customization — presentation only */
+html, body {
+    background-color: #090b10;
+    background-image: linear-gradient(rgba(5, 8, 15, 0.72), rgba(5, 8, 15, 0.78)), url("../../assets/gamemario-ps4.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.mainContainer, #initial-screen, #exploit-main-screen {
+    background-color: transparent !important;
+}
+#exploit-status-panel, #payloadsSection {
+    background-color: rgba(25, 31, 43, 0.88) !important;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+#gamemario-brand-card {
+    position: absolute;
+    top: 14px;
+    left: 50%;
+    z-index: 30;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    display: -webkit-flex;
+    display: flex;
+    -webkit-align-items: center;
+    align-items: center;
+    direction: rtl;
+    white-space: nowrap;
+    padding: 7px 13px;
+    background: rgba(12, 15, 22, 0.90);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+    color: #fff;
+    box-sizing: border-box;
+}
+#gamemario-brand-card img {
+    display: block;
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    margin-left: 10px;
+}
+#gamemario-brand-card .gamemario-brand-copy {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    line-height: 1.35;
+    text-align: right;
+}
+#gamemario-brand-card strong {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+}
+#gamemario-brand-card a {
+    color: #f0b4b4;
+    font-size: 13px;
+    text-decoration: none;
+}
+#gamemario-brand-card a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+@media (max-width: 760px) {
+    #gamemario-brand-card {
+        top: 8px;
+        padding: 5px 9px;
+    }
+    #gamemario-brand-card img {
+        width: 34px;
+        height: 34px;
+    }
+    #gamemario-brand-card strong { font-size: 13px; }
+    #gamemario-brand-card a { font-size: 12px; }
+}
