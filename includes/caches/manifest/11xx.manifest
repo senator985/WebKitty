@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# v4
+# v5
 # Generated on 2026-12-08
 
 CACHE:
@@ -11,6 +11,8 @@ CACHE:
 ../../../includes/assets/icons/favicon.ico
 ../../../includes/assets/icons/peeking-cat.svg
 ../../../includes/assets/icons/webkitty.svg
+../../../includes/assets/gamemario-logo.svg
+../../../includes/assets/gamemario-ps4.jpg
 ../../../includes/assets/icons/cat-face.svg
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
