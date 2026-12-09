@@ -18,7 +18,7 @@
     <meta property="og:description"
         content="WebKitty is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.70 - 14.02.">
     <meta property="og:image" content="./includes/assets/icons/webkitty.svg">
-    <meta property="og:url" content="http://webkitty.arabpixel.net">
+    <!-- og:url omitted: this project may be hosted on a custom domain. -->
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary">
@@ -143,7 +143,7 @@
                 <p id="exploitChainLabel" class="text-white/70 text-lg mb-4">-</p>
             </div>
             <a class="hidden secondHostBtn bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center"
-                href="./" style="text-decoration: none;">
+                href="./" onclick="var localHttpUrl = new URL(window.location.href); localHttpUrl.protocol = 'http:'; this.href = localHttpUrl.toString();" style="text-decoration: none;">
                 <button
                     class="bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center">Load
                     payloads using a PayLoader - External link</button>
